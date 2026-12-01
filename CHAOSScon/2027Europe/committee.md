@@ -2,6 +2,7 @@
 
 * Dawn Foster
 * Daniel Izquierdo
+* Teledua Adedokun
 * Matt Germonprez
 * Maryblessing Okolie
 * Adrian Edwards
