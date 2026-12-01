@@ -11,13 +11,16 @@
 **Time:** 
 _TBA_
 
-### 🎟️ Registration
-
-_TBA_
-
 ### 📝 Call for Proposals
 
 **Submission Deadline:** Sunday, December 9, 2026, End of Day, Anywhere on Earth
 
 The [CFP Form](https://forms.gle/K6P9vdfRLZsGjVLL8) has more details about submitting sessions.
+
+### 🎟️ Registration Details
+
+_TBA_
+
+Please register below!
+
 
