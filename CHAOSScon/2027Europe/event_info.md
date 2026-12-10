@@ -20,9 +20,9 @@ The [CFP Form](https://forms.gle/K6P9vdfRLZsGjVLL8) has more details about submi
 
 There are two ticket levels for this year's CHAOSScon:
 
-**CHAOSScon EU (Day Pass): €50.00**
+**CHAOSScon EU (Earlybird: Day Pass): €50.00**
 
-This ticket gives you full access to CHAOSScon EU. You can attend all talks, panels, and hands-on and interactive sessions throughout the day. This ticket also includes lunch, coffee and snacks, and any other social activities.
+This ticket gives you full access to CHAOSScon EU. You can attend all talks, panels, and hands-on and interactive sessions throughout the day. This ticket also includes lunch, coffee and snacks, and any other social activities. This Earlybird access is available until December 31, 2026, before the switch to €75.00
 
 **CHAOSScon EU + Open Source Village (2-week Pass): €200.00**
 
