@@ -12,7 +12,7 @@
 
 ### 📝 Call for Proposals
 
-**Submission Deadline:** Wednesday, December 9, 2026, End of Day, Anywhere on Earth
+**Submission Deadline Extended:** Sunday, December 13, 2026, End of Day, Anywhere on Earth.
 
 The [CFP Form](https://forms.gle/K6P9vdfRLZsGjVLL8) has more details about submitting sessions.
 
